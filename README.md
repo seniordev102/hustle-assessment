@@ -1,7 +1,3 @@
-Got it! Here's an updated version of the `README.md` file that includes instructions on how to use an `.env` file for storing the backend URL. This will make it easier to manage environment-specific configurations (like backend URLs) in development and production.
-
----
-
 # Feed App
 
 This is a mobile application built using **React Native** (with Expo) and **Node.js** (with Express). It allows users to view and search items fetched from a backend API with pagination and infinite scroll functionality.
@@ -12,6 +8,10 @@ This is a mobile application built using **React Native** (with Expo) and **Node
 * Infinite scroll and pagination to load more items.
 * A simple and clean profile page.
 * Responsive design optimized for both mobile and web.
+
+## Video Preview
+
+<video src="./feed-app-mobile.mp4" controls width="300"></video>
 
 ---
 
