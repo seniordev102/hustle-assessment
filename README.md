@@ -13,8 +13,6 @@ This is a mobile application built using **React Native** (with Expo) and **Node
 
 <video src="./feed-app-mobile.mp4" controls width="300"></video>
 
----
-
 ## Table of Contents
 
 * [Development Environment Setup](#development-environment-setup)
