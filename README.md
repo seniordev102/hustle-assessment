@@ -11,6 +11,7 @@ This is a mobile application built using **React Native** (with Expo) and **Node
 
 ## Video Preview
 
+[Demo Video](./feed-app-mobile.mp4)
 <video src="./feed-app-mobile.mp4" controls width="300"></video>
 
 ## Table of Contents
